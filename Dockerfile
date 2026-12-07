@@ -1,6 +1,6 @@
 # ---- CA bundle ----
 # Certificates are architecture-independent, so fetch them on the build host.
-FROM --platform=$BUILDPLATFORM alpine:3.24 AS certs
+FROM --platform=$BUILDPLATFORM alpine:3.25 AS certs
 # The release image ships this CA bundle. Fail the build rather than ship one
 # that still trusts the distrusted emSign roots (removed in 20261020-r0).
 RUN apk add --no-cache --upgrade \
