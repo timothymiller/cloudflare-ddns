@@ -262,6 +262,8 @@ A `.env` file or `docker run -e` holds a single line, so use those for one URL o
 
 A heartbeat is sent at startup, after every update cycle (success or fail), and at shutdown. For Uptime Kuma, create a **Push** monitor and paste its URL; the `?status=up&msg=OK&ping=` part that Uptime Kuma shows is removed automatically.
 
+`HEALTHCHECKS` also works with other services that accept Healthchecks.io-style ping URLs (`/start` and `/fail` are appended to it), e.g. [Heartbell](https://heartbell.dev/?ref=cloudflare-ddns): `https://heartbell.dev/p/<uuid>`.
+
 ### Timeouts and output
 
 | Variable | Default | Description |
